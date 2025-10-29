@@ -1,0 +1,29 @@
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+}
+.card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:18px;
+  border-radius:14px;
+  background:#fff;
+  box-shadow:0 10px 24px rgba(0,0,0,.08);
+  flex-basis:260px;  /* min width before wrapping */
+  flex-grow:1;       /* fill remaining space */
+}
+.card img{
+  width:140px; height:90px;
+  object-fit:cover;
+  border-radius:10px;
+  flex-shrink:0;
+}
+.card h3{
+  flex-grow:1;
+  margin:0;
+  font-size:18px;
+  padding-left:4px;
+}

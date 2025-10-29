@@ -1,0 +1,35 @@
+/* Importing Google fonts */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Importing component files */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* General style rules for fonts and colors */
+:root{
+  --primary:#6B72E1;  /* class demo style */
+  --text:#222;
+  --bg:#fff;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  font-family:'Lora', serif;
+  font-size:18px;
+  margin:0;
+  color:var(--text);
+  background:var(--bg);
+}
+
+h1,h2,h3{
+  font-family:'Roboto', sans-serif;
+  font-weight:700;
+  margin:0 0 10px;
+}
+
+h2{ margin:0 0 16px; }
+a{ text-decoration:none; color:inherit; }

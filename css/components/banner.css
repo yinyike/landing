@@ -1,0 +1,19 @@
+.banner{
+  /* Transparent gradient above + image below (path is from css/components/) */
+  background-image:
+    linear-gradient(-225deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 55%),
+    url("../../images/hero.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:150px 0;
+  color:#fff;
+}
+.banner .container{ text-align:left; }
+.banner h1{ color:#fff; font-size:52px; line-height:1.1; margin-bottom:8px; }
+.banner h2{ color:#fff; font-size:22px; font-weight:300; opacity:.9; margin-bottom:22px; }
+
+@media (max-width:640px){
+  .banner{ padding:110px 0; }
+  .banner h1{ font-size:34px; }
+  .banner h2{ font-size:18px; }
+}
